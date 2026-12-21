@@ -1,0 +1,17 @@
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.container h1 {
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.container h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
